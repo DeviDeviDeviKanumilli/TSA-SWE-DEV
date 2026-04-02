@@ -41,7 +41,6 @@ The Electron overlay uses the **Chromium Web Speech API** (`SpeechRecognition`) 
 | File | Purpose |
 |------|---------|
 | `docs/README.md` | **Index** of everything under `docs/` |
-| `docs/CLAUDE_CODE_INTRO.md` | **Claude Code** — pasteable session intro (+ file add/remove OK) |
 | `docs/FALLBACKS.md` | **No Perplexity / ES / Stagehand / Anthropic** — what still works |
 | `docs/COMPLETE_REFERENCE.md` | **Full rollup** (planning + Electron/STT/Stagehand gotchas) |
 | `docs/NEXAOS.md` | **Product overview** + **reference UI example interactions** (`docs/figures/`) |
