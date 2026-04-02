@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* NexaOS — clean flat panel (no stacked glass / shaders) */
+:root {
+  --nexa-app-bg: #0c0a10;
+  --nexa-panel-bg: #14121a;
+  --nexa-panel-border: rgba(255, 255, 255, 0.09);
+  --nexa-radius: 14px;
+
+  --nexa-wordmark: rgba(255, 255, 255, 0.75);
+  --nexa-greeting: rgba(255, 255, 255, 0.92);
+  --nexa-bubble-user: rgba(255, 255, 255, 0.08);
+  --nexa-bubble-assistant: rgba(255, 255, 255, 0.1);
+  --nexa-divider: rgba(255, 255, 255, 0.06);
+
+  --nexa-mic-idle-bg: rgba(255, 255, 255, 0.1);
+  --nexa-mic-active-bg: rgba(99, 102, 241, 0.35);
+  --nexa-mic-border: rgba(255, 255, 255, 0.2);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: transparent;
+  overflow: hidden;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+  background: transparent;
+}
+
+.nexa-app-root {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--nexa-app-bg);
+}
+
+.nexa-panel {
+  width: 700px;
+  height: 350px;
+  border-radius: var(--nexa-radius);
+  background: var(--nexa-panel-bg);
+  border: 1px solid var(--nexa-panel-border);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.45);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.nexa-wordmark {
+  color: var(--nexa-wordmark);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.nexa-greeting {
+  text-align: center;
+  color: var(--nexa-greeting);
+  font-size: clamp(22px, 4.2vw, 28px);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+
+/* Transcript scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+@keyframes blink {
+  0%,
+  50% {
+    opacity: 1;
+  }
+  51%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.drag-region {
+  -webkit-app-region: drag;
+}
+
+.no-drag {
+  -webkit-app-region: no-drag;
+}
